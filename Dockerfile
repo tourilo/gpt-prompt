@@ -13,4 +13,4 @@ COPY . .
 
 EXPOSE 8500
 
-CMD flask db upgrade && flask run --host=0.0.0.0 --port=8500
+CMD flask run --host=0.0.0.0 --port=8500
